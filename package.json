@@ -1,0 +1,29 @@
+{
+  "name": "twitter-sqlite",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "waku dev",
+    "build": "waku build",
+    "start": "waku start"
+  },
+  "dependencies": {
+    "react": "~19.2.4",
+    "react-dom": "~19.2.4",
+    "react-dropzone": "^15.0.0",
+    "react-server-dom-webpack": "~19.2.4",
+    "sql-formatter": "^15.7.2",
+    "sql.js": "^1.14.0",
+    "waku": "1.0.0-alpha.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.0",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3"
+  }
+}
